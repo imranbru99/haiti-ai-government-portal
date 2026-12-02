@@ -1,0 +1,1067 @@
+{
+  "name": "Haiti",
+  "slug": "haiti",
+  "iso2": "HT",
+  "accent": "#00209F",
+  "capital": "Port-au-Prince",
+  "officialName": "Repiblik d Ayiti",
+  "tagline": "Port-au-Prince under an acting prime minister, with the presidency vacant.",
+  "population": "About 11.7 million",
+  "departmentsOnline": 18,
+  "languages": [
+    "Haitian Creole",
+    "French"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "The Fils-Aimé council is labelled transitional and the presidency is recorded as vacant.",
+    "Department, arrondissement and commune.",
+    "Public health, national education and Haitians abroad are separate desks."
+  ],
+  "priorityServices": [
+    "interieur",
+    "justice",
+    "affaires-etrangeres",
+    "diaspora",
+    "finances",
+    "plan"
+  ],
+  "nationalFocus": "Say the presidency is vacant, and still route clinic files to public health and school files to national education.",
+  "geo": {
+    "levels": [
+      "Département",
+      "Arrondissement",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Ouest",
+        "districts": [
+          {
+            "name": "Port-au-Prince",
+            "areas": [
+              "Port-au-Prince",
+              "Delmas",
+              "Pétion-Ville",
+              "Carrefour"
+            ]
+          },
+          {
+            "name": "Croix-des-Bouquets",
+            "areas": [
+              "Croix-des-Bouquets",
+              "Tabarre"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nord",
+        "districts": [
+          {
+            "name": "Cap-Haïtien",
+            "areas": [
+              "Cap-Haïtien",
+              "Quartier-Morin"
+            ]
+          },
+          {
+            "name": "Limbé",
+            "areas": [
+              "Limbé",
+              "Bas-Limbé"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artibonite",
+        "districts": [
+          {
+            "name": "Gonaïves",
+            "areas": [
+              "Gonaïves",
+              "Gros-Morne"
+            ]
+          },
+          {
+            "name": "Saint-Marc",
+            "areas": [
+              "Saint-Marc",
+              "Verrettes"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sud",
+        "districts": [
+          {
+            "name": "Les Cayes",
+            "areas": [
+              "Les Cayes",
+              "Torbeck"
+            ]
+          },
+          {
+            "name": "Aquin",
+            "areas": [
+              "Aquin",
+              "Cavaillon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centre",
+        "districts": [
+          {
+            "name": "Hinche",
+            "areas": [
+              "Hinche",
+              "Maïssade"
+            ]
+          },
+          {
+            "name": "Mirebalais",
+            "areas": [
+              "Mirebalais",
+              "Lascahobas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grand'Anse",
+        "districts": [
+          {
+            "name": "Jérémie",
+            "areas": [
+              "Jérémie",
+              "Abricots"
+            ]
+          },
+          {
+            "name": "Anse-d'Hainault",
+            "areas": [
+              "Anse-d'Hainault",
+              "Dame-Marie"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nord-Est",
+        "districts": [
+          {
+            "name": "Fort-Liberté",
+            "areas": [
+              "Fort-Liberté",
+              "Ouanaminthe"
+            ]
+          },
+          {
+            "name": "Trou-du-Nord",
+            "areas": [
+              "Trou-du-Nord",
+              "Terrier-Rouge"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nippes",
+        "districts": [
+          {
+            "name": "Miragoâne",
+            "areas": [
+              "Miragoâne",
+              "Petite-Rivière-de-Nippes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Transitional executive. The presidency is vacant. An acting prime minister heads the council of ministers while elected institutions remain un-restored.",
+  "executive": "The presidency is vacant. Alix Didier Fils-Aimé is acting prime minister and heads the council of ministers. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Haiti services under acting prime minister Alix Didier Fils-Aimé, with the presidency vacant: public health, national education, and the interior, across the ten departments.",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Gouvernement_Fils-Aim%C3%A9",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "interieur",
+      "name": "Ministère de l'Intérieur et des Collectivités territoriales (Interior)",
+      "description": "Ministère de l'Intérieur et des Collectivités territoriales (Interior) is the desk residents of Repiblik d Ayiti use for Acte d'état civil, Autorisation communale, and Carte d'identification. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Acte d'état civil",
+          "description": "Acte d'état civil is a live service of Ministère de l'Intérieur et des Collectivités territoriales (Interior). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorisation communale",
+          "description": "Autorisation communale is a live service of Ministère de l'Intérieur et des Collectivités territoriales (Interior). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte d'identification",
+          "description": "Carte d'identification is a live service of Ministère de l'Intérieur et des Collectivités territoriales (Interior). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Acte d'état civil file was sent back because the name on the form does not match the civil register used by Ministère de l'Intérieur et des Collectivités territoriales (Interior).",
+        "The receipt for Autorisation communale is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Carte d'identification without travelling twice."
+      ],
+      "documentTips": [
+        "For Acte d'état civil, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Autorisation communale, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Acte d'état civil",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Intérieur et des Collectivités territoriales (Interior). Ask whether Acte d'état civil is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Acte d'état civil with the name and date already held for Autorisation communale."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Carte d'identification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministère de la Justice et de la Sécurité publique (Justice and Public Security)",
+      "description": "Ministère de la Justice et de la Sécurité publique (Justice and Public Security) is the desk residents of Repiblik d Ayiti use for Certificat de police, Aide judiciaire, and Plainte au parquet. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Certificat de police",
+          "description": "Certificat de police is a live service of Ministère de la Justice et de la Sécurité publique (Justice and Public Security). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide judiciaire",
+          "description": "Aide judiciaire is a live service of Ministère de la Justice et de la Sécurité publique (Justice and Public Security). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plainte au parquet",
+          "description": "Plainte au parquet is a live service of Ministère de la Justice et de la Sécurité publique (Justice and Public Security). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Certificat de police file was sent back because the name on the form does not match the civil register used by Ministère de la Justice et de la Sécurité publique (Justice and Public Security).",
+        "The receipt for Aide judiciaire is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plainte au parquet without travelling twice."
+      ],
+      "documentTips": [
+        "For Certificat de police, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Aide judiciaire, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de police",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Justice et de la Sécurité publique (Justice and Public Security). Ask whether Certificat de police is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Certificat de police with the name and date already held for Aide judiciaire."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plainte au parquet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affaires-etrangeres",
+      "name": "Ministère des Affaires étrangères et des Cultes (Foreign Affairs)",
+      "description": "Ministère des Affaires étrangères et des Cultes (Foreign Affairs) is the desk residents of Repiblik d Ayiti use for Passeport haïtien, Légalisation, and Enregistrement consulaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Passeport haïtien",
+          "description": "Passeport haïtien is a live service of Ministère des Affaires étrangères et des Cultes (Foreign Affairs). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is a live service of Ministère des Affaires étrangères et des Cultes (Foreign Affairs). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Enregistrement consulaire",
+          "description": "Enregistrement consulaire is a live service of Ministère des Affaires étrangères et des Cultes (Foreign Affairs). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Passeport haïtien file was sent back because the name on the form does not match the civil register used by Ministère des Affaires étrangères et des Cultes (Foreign Affairs).",
+        "The receipt for Légalisation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Enregistrement consulaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Passeport haïtien, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Légalisation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passeport haïtien",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Affaires étrangères et des Cultes (Foreign Affairs). Ask whether Passeport haïtien is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Passeport haïtien with the name and date already held for Légalisation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Enregistrement consulaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "diaspora",
+      "name": "Ministère des Haïtiens vivant à l'étranger (Haitians Abroad)",
+      "description": "Ministère des Haïtiens vivant à l'étranger (Haitians Abroad) is the desk residents of Repiblik d Ayiti use for Carte consulaire, Programme diaspora, and Investissement de la diaspora. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Carte consulaire",
+          "description": "Carte consulaire is a live service of Ministère des Haïtiens vivant à l'étranger (Haitians Abroad). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Programme diaspora",
+          "description": "Programme diaspora is a live service of Ministère des Haïtiens vivant à l'étranger (Haitians Abroad). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Investissement de la diaspora",
+          "description": "Investissement de la diaspora is a live service of Ministère des Haïtiens vivant à l'étranger (Haitians Abroad). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte consulaire file was sent back because the name on the form does not match the civil register used by Ministère des Haïtiens vivant à l'étranger (Haitians Abroad).",
+        "The receipt for Programme diaspora is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Investissement de la diaspora without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte consulaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Programme diaspora, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte consulaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Haïtiens vivant à l'étranger (Haitians Abroad). Ask whether Carte consulaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte consulaire with the name and date already held for Programme diaspora."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Investissement de la diaspora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finances",
+      "name": "Ministère de l'Économie et des Finances (Economy and Finance)",
+      "description": "Ministère de l'Économie et des Finances (Economy and Finance) is the desk residents of Repiblik d Ayiti use for Numéro d'identification fiscale, Déclaration à la DGI, and Quitus fiscal. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Numéro d'identification fiscale",
+          "description": "Numéro d'identification fiscale is a live service of Ministère de l'Économie et des Finances (Economy and Finance). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Déclaration à la DGI",
+          "description": "Déclaration à la DGI is a live service of Ministère de l'Économie et des Finances (Economy and Finance). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Quitus fiscal",
+          "description": "Quitus fiscal is a live service of Ministère de l'Économie et des Finances (Economy and Finance). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Numéro d'identification fiscale file was sent back because the name on the form does not match the civil register used by Ministère de l'Économie et des Finances (Economy and Finance).",
+        "The receipt for Déclaration à la DGI is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Quitus fiscal without travelling twice."
+      ],
+      "documentTips": [
+        "For Numéro d'identification fiscale, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Déclaration à la DGI, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Numéro d'identification fiscale",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Économie et des Finances (Economy and Finance). Ask whether Numéro d'identification fiscale is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Numéro d'identification fiscale with the name and date already held for Déclaration à la DGI."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Quitus fiscal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "plan",
+      "name": "Ministère de la Planification et de la Coopération externe (Planning)",
+      "description": "Ministère de la Planification et de la Coopération externe (Planning) is the desk residents of Repiblik d Ayiti use for Projet de coopération, Banque de projets, and Suivi du plan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Projet de coopération",
+          "description": "Projet de coopération is a live service of Ministère de la Planification et de la Coopération externe (Planning). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Banque de projets",
+          "description": "Banque de projets is a live service of Ministère de la Planification et de la Coopération externe (Planning). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Suivi du plan",
+          "description": "Suivi du plan is a live service of Ministère de la Planification et de la Coopération externe (Planning). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Projet de coopération file was sent back because the name on the form does not match the civil register used by Ministère de la Planification et de la Coopération externe (Planning).",
+        "The receipt for Banque de projets is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Suivi du plan without travelling twice."
+      ],
+      "documentTips": [
+        "For Projet de coopération, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Banque de projets, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Projet de coopération",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Planification et de la Coopération externe (Planning). Ask whether Projet de coopération is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Projet de coopération with the name and date already held for Banque de projets."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Suivi du plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture)",
+      "description": "Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture) is the desk residents of Repiblik d Ayiti use for Carte de planteur, Intrant agricole, and Encadrement rural. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Carte de planteur",
+          "description": "Carte de planteur is a live service of Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Intrant agricole",
+          "description": "Intrant agricole is a live service of Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Encadrement rural",
+          "description": "Encadrement rural is a live service of Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte de planteur file was sent back because the name on the form does not match the civil register used by Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture).",
+        "The receipt for Intrant agricole is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Encadrement rural without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte de planteur, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Intrant agricole, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte de planteur",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (Agriculture). Ask whether Carte de planteur is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte de planteur with the name and date already held for Intrant agricole."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Encadrement rural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "travaux",
+      "name": "Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport)",
+      "description": "Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport) is the desk residents of Repiblik d Ayiti use for Permis de conduire, Licence de transporteur, and Plainte de route. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is a live service of Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licence de transporteur",
+          "description": "Licence de transporteur is a live service of Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plainte de route",
+          "description": "Plainte de route is a live service of Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permis de conduire file was sent back because the name on the form does not match the civil register used by Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport).",
+        "The receipt for Licence de transporteur is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plainte de route without travelling twice."
+      ],
+      "documentTips": [
+        "For Permis de conduire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licence de transporteur, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de conduire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Travaux publics, des Transports et de la Communication (Public Works and Transport). Ask whether Permis de conduire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permis de conduire with the name and date already held for Licence de transporteur."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plainte de route."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "commerce",
+      "name": "Ministère du Commerce et de l'Industrie (Commerce and Industry)",
+      "description": "Ministère du Commerce et de l'Industrie (Commerce and Industry) is the desk residents of Repiblik d Ayiti use for Patente, Licence d'importation, and Registre du commerce. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Patente",
+          "description": "Patente is a live service of Ministère du Commerce et de l'Industrie (Commerce and Industry). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licence d'importation",
+          "description": "Licence d'importation is a live service of Ministère du Commerce et de l'Industrie (Commerce and Industry). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is a live service of Ministère du Commerce et de l'Industrie (Commerce and Industry). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Patente file was sent back because the name on the form does not match the civil register used by Ministère du Commerce et de l'Industrie (Commerce and Industry).",
+        "The receipt for Licence d'importation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registre du commerce without travelling twice."
+      ],
+      "documentTips": [
+        "For Patente, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licence d'importation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Patente",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Commerce et de l'Industrie (Commerce and Industry). Ask whether Patente is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Patente with the name and date already held for Licence d'importation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registre du commerce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourisme",
+      "name": "Ministère du Tourisme (Tourism)",
+      "description": "Ministère du Tourisme (Tourism) is the desk residents of Repiblik d Ayiti use for Licence touristique, Classement d'hôtel, and Carte de guide. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Licence touristique",
+          "description": "Licence touristique is a live service of Ministère du Tourisme (Tourism). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Classement d'hôtel",
+          "description": "Classement d'hôtel is a live service of Ministère du Tourisme (Tourism). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte de guide",
+          "description": "Carte de guide is a live service of Ministère du Tourisme (Tourism). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licence touristique file was sent back because the name on the form does not match the civil register used by Ministère du Tourisme (Tourism).",
+        "The receipt for Classement d'hôtel is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Carte de guide without travelling twice."
+      ],
+      "documentTips": [
+        "For Licence touristique, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Classement d'hôtel, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence touristique",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère du Tourisme (Tourism). Ask whether Licence touristique is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licence touristique with the name and date already held for Classement d'hôtel."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Carte de guide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environnement",
+      "name": "Ministère de l'Environnement (Environment)",
+      "description": "Ministère de l'Environnement (Environment) is the desk residents of Repiblik d Ayiti use for Permis environnemental, Aire protégée, and Plainte environnementale. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Permis environnemental",
+          "description": "Permis environnemental is a live service of Ministère de l'Environnement (Environment). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aire protégée",
+          "description": "Aire protégée is a live service of Ministère de l'Environnement (Environment). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plainte environnementale",
+          "description": "Plainte environnementale is a live service of Ministère de l'Environnement (Environment). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permis environnemental file was sent back because the name on the form does not match the civil register used by Ministère de l'Environnement (Environment).",
+        "The receipt for Aire protégée is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plainte environnementale without travelling twice."
+      ],
+      "documentTips": [
+        "For Permis environnemental, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Aire protégée, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis environnemental",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Environnement (Environment). Ask whether Permis environnemental is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permis environnemental with the name and date already held for Aire protégée."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plainte environnementale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministère de l'Éducation nationale et de la Formation professionnelle (National Education)",
+      "description": "Ministère de l'Éducation nationale et de la Formation professionnelle (National Education) is the desk residents of Repiblik d Ayiti use for Inscription scolaire, Examen officiel, and Bourse scolaire. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Inscription scolaire",
+          "description": "Inscription scolaire is a live service of Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Examen officiel",
+          "description": "Examen officiel is a live service of Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bourse scolaire",
+          "description": "Bourse scolaire is a live service of Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Inscription scolaire file was sent back because the name on the form does not match the civil register used by Ministère de l'Éducation nationale et de la Formation professionnelle (National Education).",
+        "The receipt for Examen officiel is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bourse scolaire without travelling twice."
+      ],
+      "documentTips": [
+        "For Inscription scolaire, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Examen officiel, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription scolaire",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de l'Éducation nationale et de la Formation professionnelle (National Education). Ask whether Inscription scolaire is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Inscription scolaire with the name and date already held for Examen officiel."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bourse scolaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministère de la Culture et de la Communication (Culture and Communication)",
+      "description": "Ministère de la Culture et de la Communication (Culture and Communication) is the desk residents of Repiblik d Ayiti use for Autorisation de spectacle, Carte de presse, and Patrimoine classé. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Autorisation de spectacle",
+          "description": "Autorisation de spectacle is a live service of Ministère de la Culture et de la Communication (Culture and Communication). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carte de presse",
+          "description": "Carte de presse is a live service of Ministère de la Culture et de la Communication (Culture and Communication). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Patrimoine classé",
+          "description": "Patrimoine classé is a live service of Ministère de la Culture et de la Communication (Culture and Communication). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Autorisation de spectacle file was sent back because the name on the form does not match the civil register used by Ministère de la Culture et de la Communication (Culture and Communication).",
+        "The receipt for Carte de presse is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Patrimoine classé without travelling twice."
+      ],
+      "documentTips": [
+        "For Autorisation de spectacle, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carte de presse, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Autorisation de spectacle",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Culture et de la Communication (Culture and Communication). Ask whether Autorisation de spectacle is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Autorisation de spectacle with the name and date already held for Carte de presse."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Patrimoine classé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "affaires-sociales",
+      "name": "Ministère des Affaires sociales et du Travail (Social Affairs and Labour)",
+      "description": "Ministère des Affaires sociales et du Travail (Social Affairs and Labour) is the desk residents of Repiblik d Ayiti use for Déclaration ONA, Inspection du travail, and Aide sociale. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Déclaration ONA",
+          "description": "Déclaration ONA is a live service of Ministère des Affaires sociales et du Travail (Social Affairs and Labour). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inspection du travail",
+          "description": "Inspection du travail is a live service of Ministère des Affaires sociales et du Travail (Social Affairs and Labour). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aide sociale",
+          "description": "Aide sociale is a live service of Ministère des Affaires sociales et du Travail (Social Affairs and Labour). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Déclaration ONA file was sent back because the name on the form does not match the civil register used by Ministère des Affaires sociales et du Travail (Social Affairs and Labour).",
+        "The receipt for Inspection du travail is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Aide sociale without travelling twice."
+      ],
+      "documentTips": [
+        "For Déclaration ONA, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Inspection du travail, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration ONA",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère des Affaires sociales et du Travail (Social Affairs and Labour). Ask whether Déclaration ONA is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Déclaration ONA with the name and date already held for Inspection du travail."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Aide sociale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sante",
+      "name": "Ministère de la Santé publique et de la Population (Public Health and Population)",
+      "description": "Ministère de la Santé publique et de la Population (Public Health and Population) is the desk residents of Repiblik d Ayiti use for Carnet de vaccination, Fiche de centre de santé, and Référence hospitalière. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Carnet de vaccination",
+          "description": "Carnet de vaccination is a live service of Ministère de la Santé publique et de la Population (Public Health and Population). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fiche de centre de santé",
+          "description": "Fiche de centre de santé is a live service of Ministère de la Santé publique et de la Population (Public Health and Population). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Référence hospitalière",
+          "description": "Référence hospitalière is a live service of Ministère de la Santé publique et de la Population (Public Health and Population). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carnet de vaccination file was sent back because the name on the form does not match the civil register used by Ministère de la Santé publique et de la Population (Public Health and Population).",
+        "The receipt for Fiche de centre de santé is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Référence hospitalière without travelling twice."
+      ],
+      "documentTips": [
+        "For Carnet de vaccination, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fiche de centre de santé, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de vaccination",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Santé publique et de la Population (Public Health and Population). Ask whether Carnet de vaccination is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carnet de vaccination with the name and date already held for Fiche de centre de santé."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Référence hospitalière."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "femme",
+      "name": "Ministère à la Condition féminine et aux Droits des femmes (Women's Rights)",
+      "description": "Ministère à la Condition féminine et aux Droits des femmes (Women's Rights) is the desk residents of Repiblik d Ayiti use for Signalement de violence, Maison d'accueil, and Programme d'autonomie. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Signalement de violence",
+          "description": "Signalement de violence is a live service of Ministère à la Condition féminine et aux Droits des femmes (Women's Rights). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Maison d'accueil",
+          "description": "Maison d'accueil is a live service of Ministère à la Condition féminine et aux Droits des femmes (Women's Rights). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Programme d'autonomie",
+          "description": "Programme d'autonomie is a live service of Ministère à la Condition féminine et aux Droits des femmes (Women's Rights). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Signalement de violence file was sent back because the name on the form does not match the civil register used by Ministère à la Condition féminine et aux Droits des femmes (Women's Rights).",
+        "The receipt for Maison d'accueil is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Programme d'autonomie without travelling twice."
+      ],
+      "documentTips": [
+        "For Signalement de violence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Maison d'accueil, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Signalement de violence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère à la Condition féminine et aux Droits des femmes (Women's Rights). Ask whether Signalement de violence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Signalement de violence with the name and date already held for Maison d'accueil."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Programme d'autonomie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jeunesse",
+      "name": "Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports)",
+      "description": "Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports) is the desk residents of Repiblik d Ayiti use for Carte de jeune, Agrément de club, and Service civique. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Carte de jeune",
+          "description": "Carte de jeune is a live service of Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Agrément de club",
+          "description": "Agrément de club is a live service of Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Service civique",
+          "description": "Service civique is a live service of Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carte de jeune file was sent back because the name on the form does not match the civil register used by Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports).",
+        "The receipt for Agrément de club is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Service civique without travelling twice."
+      ],
+      "documentTips": [
+        "For Carte de jeune, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Agrément de club, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte de jeune",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Jeunesse, des Sports et de l'Action civique (Youth and Sports). Ask whether Carte de jeune is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carte de jeune with the name and date already held for Agrément de club."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Service civique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defense",
+      "name": "Ministère de la Défense (Defence)",
+      "description": "Ministère de la Défense (Defence) is the desk residents of Repiblik d Ayiti use for Recensement, Réserviste, and Note de la défense. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Recensement",
+          "description": "Recensement is a live service of Ministère de la Défense (Defence). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Réserviste",
+          "description": "Réserviste is a live service of Ministère de la Défense (Defence). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Note de la défense",
+          "description": "Note de la défense is a live service of Ministère de la Défense (Defence). The counter in Repiblik d Ayiti records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Recensement file was sent back because the name on the form does not match the civil register used by Ministère de la Défense (Defence).",
+        "The receipt for Réserviste is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Note de la défense without travelling twice."
+      ],
+      "documentTips": [
+        "For Recensement, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Réserviste, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Recensement",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministère de la Défense (Defence). Ask whether Recensement is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Recensement with the name and date already held for Réserviste."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Note de la défense."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
